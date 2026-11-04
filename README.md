@@ -44,7 +44,6 @@
 | 项目 | 说明 |
 | :-- | :-- |
 | [**fastapi-react-admin**](https://github.com/yilecoding/fastapi-react-admin)<br/><img src="https://img.shields.io/github/stars/yilecoding/fastapi-react-admin?style=flat-square&color=0c1222" alt="stars"/> | 中后台底座：FastAPI + React 19 + shadcn/ui · 行级数据权限 · 保活多页签 · 审批流 · 受登录人权限约束的 AI 助手 · 开放 API · S3 断点续传 · PostgreSQL / SQL Server / MySQL 三库支持 · [在线演示](https://fra.wubunan.com) |
-| [**agent-skills**](https://github.com/yilecoding/agent-skills) | 个人 Agent Skills：按暂存改动生成规范的中文提交信息，把项目与知识笔记分流进知识库 |
 | [**helper-scripts**](https://github.com/yilecoding/helper-scripts) | 24 个实用油猴脚本：刷课连播、阅读增强、去广告、解除复制限制、一键导出…… |
 
 <br/>
