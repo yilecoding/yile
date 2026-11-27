@@ -48,6 +48,12 @@
 
 <br/>
 
+## 📊 GitHub 活动
+
+<img src="./assets/stats.svg" width="100%" alt="GitHub 活动：近一年贡献、Commit、Pull Request、Star、Fork 与贡献热力图（每日自动更新）"/>
+
+<br/>
+
 ## 🛠️ 技术栈
 
 <div align="center">
