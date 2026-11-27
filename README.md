@@ -43,8 +43,8 @@
 
 | 项目 | 说明 |
 | :-- | :-- |
-| [**fastapi-react-admin**](https://github.com/yilecoding/fastapi-react-admin)<br/><img src="https://img.shields.io/github/stars/yilecoding/fastapi-react-admin?style=flat-square&color=0c1222" alt="stars"/> | 中后台底座：FastAPI + React 19 + shadcn/ui · 行级数据权限 · 保活多页签 · 审批流 · 受登录人权限约束的 AI 助手 · 开放 API · S3 断点续传 · PostgreSQL / SQL Server / MySQL 三库支持 · [在线演示](https://fra.wubunan.com) |
-| [**helper-scripts**](https://github.com/yilecoding/helper-scripts) | 24 个实用油猴脚本：刷课连播、阅读增强、去广告、解除复制限制、一键导出…… |
+| [**fastapi-react-admin**](https://github.com/yile2020/fastapi-react-admin)<br/><img src="https://img.shields.io/github/stars/yile2020/fastapi-react-admin?style=flat-square&color=0c1222" alt="stars"/> | 中后台底座：FastAPI + React 19 + shadcn/ui · 行级数据权限 · 保活多页签 · 审批流 · 受登录人权限约束的 AI 助手 · 开放 API · S3 断点续传 · PostgreSQL / SQL Server / MySQL 三库支持 · [在线演示](https://fra.wubunan.com) |
+| [**helper-scripts**](https://github.com/yile2020/helper-scripts) | 24 个实用油猴脚本：刷课连播、阅读增强、去广告、解除复制限制、一键导出…… |
 
 <br/>
 
@@ -84,7 +84,7 @@
 
 ## ⚙️ 做过的事
 
-- 🤖 AI 助手与登录人权限对齐：工具调用受功能权限和数据范围约束，写操作先预演、确认后才执行，全程审计 → [fastapi-react-admin](https://github.com/yilecoding/fastapi-react-admin)
+- 🤖 AI 助手与登录人权限对齐：工具调用受功能权限和数据范围约束，写操作先预演、确认后才执行，全程审计 → [fastapi-react-admin](https://github.com/yile2020/fastapi-react-admin)
 - 🔌 MCP 网关把同一套受约束的能力开放给外部 Agent；工具动态调用 + 长程会话记忆压缩，控 Token 成本
 - 🧠 RAG 全链路自建：分块 → 向量化 → 入库 → 稠密 + 稀疏多路检索
 - 🎨 大模型辅助图形空间布局，替代失真的传统图论算法
