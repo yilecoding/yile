@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
   <title id="t">GitHub 活动</title>
-  <desc id="d">近一年贡献 2,470，Commit 1,959，Pull Request 282，Star 279，Fork 230</desc>
+  <desc id="d">近一年贡献 2,517，Commit 1,987，Pull Request 294，Star 278，Fork 229</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0c1222"/>
@@ -33,19 +33,19 @@
   <text x="40" y="40" class="mono ttl" fill="#34d399">// GITHUB 活动</text>
   <text x="960" y="40" class="mono ttl" fill="#64748b" text-anchor="end">@yile2020</text>
   <rect x="40.0" y="62" width="172.8" height="92" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
-  <text x="60.0" y="112" class="sans num" fill="url(#accent)">2,470</text>
+  <text x="60.0" y="112" class="sans num" fill="url(#accent)">2,517</text>
   <text x="60.0" y="138" class="sans lbl" fill="#94a3b8">近一年贡献</text>
   <rect x="226.8" y="62" width="172.8" height="92" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
-  <text x="246.8" y="112" class="sans num" fill="url(#accent)">1,959</text>
+  <text x="246.8" y="112" class="sans num" fill="url(#accent)">1,987</text>
   <text x="246.8" y="138" class="sans lbl" fill="#94a3b8">Commit</text>
   <rect x="413.6" y="62" width="172.8" height="92" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
-  <text x="433.6" y="112" class="sans num" fill="url(#accent)">282</text>
+  <text x="433.6" y="112" class="sans num" fill="url(#accent)">294</text>
   <text x="433.6" y="138" class="sans lbl" fill="#94a3b8">Pull Request</text>
   <rect x="600.4" y="62" width="172.8" height="92" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
-  <text x="620.4" y="112" class="sans num" fill="url(#accent)">279</text>
+  <text x="620.4" y="112" class="sans num" fill="url(#accent)">278</text>
   <text x="620.4" y="138" class="sans lbl" fill="#94a3b8">Star</text>
   <rect x="787.2" y="62" width="172.8" height="92" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
-  <text x="807.2" y="112" class="sans num" fill="url(#accent)">230</text>
+  <text x="807.2" y="112" class="sans num" fill="url(#accent)">229</text>
   <text x="807.2" y="138" class="sans lbl" fill="#94a3b8">Fork</text>
   <rect x="93.6" y="196.0" width="12" height="12" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2025-11-30：0</title></rect>
   <rect x="93.6" y="211.4" width="12" height="12" rx="2.5" fill="#ffffff" fill-opacity="0.06"><title>2025-12-01：0</title></rect>
@@ -426,7 +426,8 @@
   <rect x="894.4" y="196.0" width="12" height="12" rx="2.5" fill="#065f46" fill-opacity="1"><title>2026-11-29：1</title></rect>
   <rect x="894.4" y="211.4" width="12" height="12" rx="2.5" fill="#065f46" fill-opacity="1"><title>2026-11-30：21</title></rect>
   <rect x="894.4" y="226.8" width="12" height="12" rx="2.5" fill="#065f46" fill-opacity="1"><title>2026-12-01：8</title></rect>
-  <rect x="894.4" y="242.2" width="12" height="12" rx="2.5" fill="#065f46" fill-opacity="1"><title>2026-12-02：24</title></rect>
+  <rect x="894.4" y="242.2" width="12" height="12" rx="2.5" fill="#065f46" fill-opacity="1"><title>2026-12-02：36</title></rect>
+  <rect x="894.4" y="257.6" width="12" height="12" rx="2.5" fill="#065f46" fill-opacity="1"><title>2026-12-03：35</title></rect>
   <text x="855" y="327.8" class="sans mon" fill="#64748b" text-anchor="end">少</text>
   <rect x="863" y="317.8" width="11" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.06"/>
   <rect x="878" y="317.8" width="11" height="11" rx="2.5" fill="#065f46" fill-opacity="1"/>
@@ -434,5 +435,5 @@
   <rect x="908" y="317.8" width="11" height="11" rx="2.5" fill="#10b981" fill-opacity="1"/>
   <rect x="923" y="317.8" width="11" height="11" rx="2.5" fill="#6ee7b7" fill-opacity="1"/>
   <text x="942" y="327.8" class="sans mon" fill="#64748b">多</text>
-  <text x="40" y="327.8" class="mono mon" fill="#475569">updated 2026-12-02 · 每日自动生成</text>
+  <text x="40" y="327.8" class="mono mon" fill="#475569">updated 2026-12-04 · 每日自动生成</text>
 </svg>
